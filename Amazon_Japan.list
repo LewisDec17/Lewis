@@ -6,6 +6,7 @@
 DOMAIN-SUFFIX,amazon.co.jp
 
 # 日本亚马逊卖家中心与广告
+DOMAIN-SUFFIX,sellercentral-japan.amazon.com
 DOMAIN-SUFFIX,sellercentral.amazon.co.jp
 DOMAIN-SUFFIX,advertising.amazon.co.jp
 DOMAIN-SUFFIX,advertise.amazon.co.jp
