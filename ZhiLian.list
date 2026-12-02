@@ -89,4 +89,6 @@ IP-CIDR,17.57.145.135/32,no-resolve
 IP-CIDR,4.145.11.36/32,no-resolve
 IP-CIDR,4.145.79.80/32,no-resolve
 IP-CIDR,43.175.7.20/32,no-resolve
+IP-CIDR,140.82.114.6/32,no-resolve
+
 
