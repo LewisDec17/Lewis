@@ -1,5 +1,5 @@
 # 自用
-# 更新日期：2025.05.28 Wednesday
+# 更新日期：2026.12.02 星期三
 # 内容：talkatone
 #;https://www.talkatone.com/
 # 名字关键字匹配
@@ -38,8 +38,6 @@ DOMAIN-SUFFIX,cdn.mobilefuse.com
 DOMAIN-SUFFIX,ep7.facebook.com
 DOMAIN-SUFFIX,a1.tktn.be:8443
 # IP段匹配
-IP-CIDR,205.164.56.0.0/20,no-resolve
-IP-CIDR,69.46.75.0.0/20,no-resolve
 IP-CIDR,50.117.27.0/24,no-resolve
 IP-CIDR,69.46.75.0/24,no-resolve
 IP-CIDR,205.164.56.0/24,no-resolve
