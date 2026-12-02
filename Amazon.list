@@ -16,7 +16,7 @@ DOMAIN-SUFFIX,sellercentral.amazon.es
 DOMAIN-SUFFIX,sellercentral.amazon.nl
 DOMAIN-SUFFIX,sellercentral.amazon.se
 DOMAIN-SUFFIX,sellercentral.amazon.pl
-DOMAIN-SUFFIX,sellercentral.amazon.co.jp
+# DOMAIN-SUFFIX,sellercentral.amazon.co.jp
 DOMAIN-SUFFIX,sellercentral.amazon.com.au
 DOMAIN-SUFFIX,sellercentral.amazon.sg
 DOMAIN-SUFFIX,sellercentral.amazon.ae
@@ -29,7 +29,7 @@ DOMAIN-SUFFIX,sellercentral.amazon.com.tr
 DOMAIN-SUFFIX,advertising.amazon.com
 DOMAIN-SUFFIX,advertising.amazon.co.uk
 DOMAIN-SUFFIX,advertising.amazon.de
-DOMAIN-SUFFIX,advertising.amazon.co.jp
+# DOMAIN-SUFFIX,advertising.amazon.co.jp
 DOMAIN-SUFFIX,brandservices.amazon.com
 DOMAIN-SUFFIX,sell.amazon.com
 DOMAIN-SUFFIX,globalselling.amazon.com
@@ -54,7 +54,7 @@ DOMAIN-SUFFIX,amazon.ie
 DOMAIN-SUFFIX,amazon.com.tr
 
 # 亚太与中东/非洲购物站点
-DOMAIN-SUFFIX,amazon.co.jp
+# DOMAIN-SUFFIX,amazon.co.jp
 DOMAIN-SUFFIX,amazon.com.au
 DOMAIN-SUFFIX,amazon.sg
 DOMAIN-SUFFIX,amazon.in
