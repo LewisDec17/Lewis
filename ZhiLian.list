@@ -67,12 +67,9 @@ DOMAIN-SUFFIX,fedex.com
 DOMAIN-SUFFIX,fedex.com.cn
 
 # IP段匹配
-IP-CIDR,173.194.793.113/32,no-resolve
 IP-CIDR,54.205.91.38/32,no-resolve
 IP-CIDR,104.18.39.59/32,no-resolve
 IP-CIDR,142.251.152.119/32,no-resolve
-IP-CIDR,205.164.56.0.0/20,no-resolve
-IP-CIDR,69.46.75.0.0/20,no-resolve
 IP-CIDR,50.117.27.0/24,no-resolve
 IP-CIDR,69.46.75.0/24,no-resolve
 IP-CIDR,205.164.56.0/24,no-resolve
@@ -88,7 +85,8 @@ IP-CIDR,142.251.45.10/32,no-resolve
 IP-CIDR,17.57.145.135/32,no-resolve
 IP-CIDR,4.145.11.36/32,no-resolve
 IP-CIDR,4.145.79.80/32,no-resolve
-IP-CIDR,43.175.7.20/32,no-resolve
 IP-CIDR,140.82.114.6/32,no-resolve
+IP-CIDR,139.199.215.251/32,no-resolve
+IP-CIDR,139.199.214.202/32,no-resolve
 
 
