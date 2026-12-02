@@ -66,6 +66,7 @@ DOMAIN-SUFFIX,fedex.com
 DOMAIN-SUFFIX,fedex.com.cn
 
 # IP段匹配
+IP-CIDR,43.154.254.18/32,no-resolve
 IP-CIDR,43.154.254.0/24,no-resolve
 IP-CIDR,54.205.91.38/32,no-resolve
 IP-CIDR,104.18.39.59/32,no-resolve
