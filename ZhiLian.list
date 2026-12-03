@@ -18,6 +18,7 @@ PROCESS-NAME,portal.worldfirst
 PROCESS-NAME,worldfirst
 PROCESS-NAME,aliexpress
 PROCESS-NAME,fedex
+PROCESS-NAME,tracking
 
 # 域名关键字匹配
 # 微信长连接与调度关键词兜底
@@ -42,6 +43,7 @@ DOMAIN-KEYWORD,worldfirst
 DOMAIN-KEYWORD,csp.aliexpress
 DOMAIN-KEYWORD,aliexpress
 DOMAIN-KEYWORD,fedex
+DOMAIN-KEYWORD,tracking.nextsls
 
 # 域名后缀匹配
 # 苹果
@@ -102,6 +104,7 @@ DOMAIN-SUFFIX,aliexpress.com
 DOMAIN-SUFFIX,alipay.com
 DOMAIN-SUFFIX,fedex.com
 DOMAIN-SUFFIX,fedex.com.cn
+DOMAIN-SUFFIX,tracking.nextsls.com
 
 # IP段匹配
 # 苹果
