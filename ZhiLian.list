@@ -1,52 +1,8 @@
 # 自用
 # 更新日期：2026.12.03 Thursday
-# 内容：国内直连
+# 内容：国内直连（已去重、去宽泛关键字误伤）
 
-# 名字关键字匹配#
-PROCESS-NAME,sellercentral.amazon
-PROCESS-NAME,sellercentral
-PROCESS-NAME,amazon
-PROCESS-NAME,baidu
-PROCESS-NAME,chinagoods
-PROCESS-NAME,huma.ysepan
-PROCESS-NAME,ysepan
-PROCESS-NAME,portal.yw56
-PROCESS-NAME,yw56
-PROCESS-NAME,dispatch.yanwentech
-PROCESS-NAME,yanwentech
-PROCESS-NAME,portal.worldfirst
-PROCESS-NAME,worldfirst
-PROCESS-NAME,aliexpress
-PROCESS-NAME,fedex
-PROCESS-NAME,tracking
-
-# 域名关键字匹配
-# 微信长连接与调度关键词兜底
-DOMAIN-KEYWORD,weixin
-DOMAIN-KEYWORD,wechat
-# 其它
-DOMAIN-KEYWORD,sellercentral.amazon
-DOMAIN-KEYWORD,sellercentral
-DOMAIN-KEYWORD,amazon
-DOMAIN-KEYWORD,baidu
-DOMAIN-KEYWORD,chinagoods
-DOMAIN-KEYWORD,huma.ysepan
-DOMAIN-KEYWORD,ysepan
-DOMAIN-KEYWORD,yiwugo
-DOMAIN-KEYWORD,portal.yw56
-DOMAIN-KEYWORD,yw56
-DOMAIN-KEYWORD,track.yw56
-DOMAIN-KEYWORD,dispatch.yanwentech
-DOMAIN-KEYWORD,yanwentech
-DOMAIN-KEYWORD,portal.worldfirst
-DOMAIN-KEYWORD,worldfirst
-DOMAIN-KEYWORD,csp.aliexpress
-DOMAIN-KEYWORD,aliexpress
-DOMAIN-KEYWORD,fedex
-DOMAIN-KEYWORD,tracking.nextsls
-
-# 域名后缀匹配
-# 苹果
+# 域名后缀匹配 - 苹果
 DOMAIN-SUFFIX,apple.com
 DOMAIN-SUFFIX,icloud.com
 DOMAIN-SUFFIX,icloud-content.com
@@ -61,7 +17,8 @@ DOMAIN-SUFFIX,apple-dns.net
 DOMAIN-SUFFIX,akadns.net
 DOMAIN-SUFFIX,crashlytics.com
 DOMAIN-SUFFIX,ls-apple.com.akadns.net
-# 微信核心域名
+
+# 域名后缀匹配 - 微信核心与静态资源 CDN
 DOMAIN-SUFFIX,weixin.qq.com
 DOMAIN-SUFFIX,wechat.com
 DOMAIN-SUFFIX,weixinbridge.com
@@ -71,7 +28,6 @@ DOMAIN-SUFFIX,weapp.me
 DOMAIN-SUFFIX,wx.qq.com
 DOMAIN-SUFFIX,wxs.qq.com
 DOMAIN-SUFFIX,weixin.com
-# 微信图片、头像、语音、视频及静态资源 CDN
 DOMAIN-SUFFIX,qpic.cn
 DOMAIN-SUFFIX,qlogo.cn
 DOMAIN-SUFFIX,gtimg.com
@@ -79,7 +35,8 @@ DOMAIN-SUFFIX,gtimg.cn
 DOMAIN-SUFFIX,idqqimg.com
 DOMAIN-SUFFIX,myapp.com
 DOMAIN-SUFFIX,tenpay.com
-# 其它
+
+# 域名后缀匹配 - 电商、物流与其它直连
 DOMAIN-SUFFIX,sellercentral.amazon.com
 DOMAIN-SUFFIX,amazon.com
 DOMAIN-SUFFIX,baidu.com
@@ -96,7 +53,6 @@ DOMAIN-SUFFIX,track.yw56.com
 DOMAIN-SUFFIX,yw56.com
 DOMAIN-SUFFIX,dispatch.yanwentech.com
 DOMAIN-SUFFIX,yanwentech.com
-DOMAIN-SUFFIX,sellercentral.amazon.com
 DOMAIN-SUFFIX,portal.worldfirst.com.cn
 DOMAIN-SUFFIX,worldfirst.com.cn
 DOMAIN-SUFFIX,csp.aliexpress.com
@@ -106,10 +62,17 @@ DOMAIN-SUFFIX,fedex.com
 DOMAIN-SUFFIX,fedex.com.cn
 DOMAIN-SUFFIX,tracking.nextsls.com
 
-# IP段匹配
-# 苹果
+# 精准域名关键字匹配（仅保留高辨识度词）
+DOMAIN-KEYWORD,chinagoods
+DOMAIN-KEYWORD,yiwugo
+DOMAIN-KEYWORD,yanwentech
+DOMAIN-KEYWORD,worldfirst
+DOMAIN-KEYWORD,tracking.nextsls
+
+# IP段匹配 - 苹果
 IP-CIDR,17.0.0.0/8,no-resolve
-# 腾讯及微信常用国内服务器 IP 段（覆盖短连接/长连接调度节点）
+
+# IP段匹配 - 腾讯及微信常用国内服务器 IP 段
 IP-CIDR,101.226.0.0/16,no-resolve
 IP-CIDR,101.227.0.0/16,no-resolve
 IP-CIDR,101.89.0.0/16,no-resolve
@@ -152,9 +115,8 @@ IP-CIDR,59.37.96.0/19,no-resolve
 IP-CIDR,61.129.0.0/16,no-resolve
 IP-CIDR,61.151.128.0/17,no-resolve
 IP-CIDR,61.241.0.0/16,no-resolve
-# 其它
-IP-CIDR,43.154.254.18/32,no-resolve
-IP-CIDR,43.154.254.0/24,no-resolve
+
+# IP段匹配 - 其它补充直连（142.251.x.x 谷歌境外段已保持注释）
 IP-CIDR,54.205.91.38/32,no-resolve
 IP-CIDR,104.18.39.59/32,no-resolve
 IP-CIDR,50.117.27.0/24,no-resolve
