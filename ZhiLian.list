@@ -20,6 +20,10 @@ PROCESS-NAME,aliexpress
 PROCESS-NAME,fedex
 
 # 域名关键字匹配
+# 微信长连接与调度关键词兜底
+DOMAIN-KEYWORD,weixin
+DOMAIN-KEYWORD,wechat
+# 其它
 DOMAIN-KEYWORD,sellercentral.amazon
 DOMAIN-KEYWORD,sellercentral
 DOMAIN-KEYWORD,amazon
@@ -40,6 +44,40 @@ DOMAIN-KEYWORD,aliexpress
 DOMAIN-KEYWORD,fedex
 
 # 域名后缀匹配
+# 苹果
+DOMAIN-SUFFIX,apple.com
+DOMAIN-SUFFIX,icloud.com
+DOMAIN-SUFFIX,icloud-content.com
+DOMAIN-SUFFIX,me.com
+DOMAIN-SUFFIX,mac.com
+DOMAIN-SUFFIX,mzstatic.com
+DOMAIN-SUFFIX,aaplimg.com
+DOMAIN-SUFFIX,cdn-apple.com
+DOMAIN-SUFFIX,apple-cloudkit.com
+DOMAIN-SUFFIX,apple-mapkit.com
+DOMAIN-SUFFIX,apple-dns.net
+DOMAIN-SUFFIX,akadns.net
+DOMAIN-SUFFIX,crashlytics.com
+DOMAIN-SUFFIX,ls-apple.com.akadns.net
+# 微信核心域名
+DOMAIN-SUFFIX,weixin.qq.com
+DOMAIN-SUFFIX,wechat.com
+DOMAIN-SUFFIX,weixinbridge.com
+DOMAIN-SUFFIX,weui.io
+DOMAIN-SUFFIX,servicewechat.com
+DOMAIN-SUFFIX,weapp.me
+DOMAIN-SUFFIX,wx.qq.com
+DOMAIN-SUFFIX,wxs.qq.com
+DOMAIN-SUFFIX,weixin.com
+# 微信图片、头像、语音、视频及静态资源 CDN
+DOMAIN-SUFFIX,qpic.cn
+DOMAIN-SUFFIX,qlogo.cn
+DOMAIN-SUFFIX,gtimg.com
+DOMAIN-SUFFIX,gtimg.cn
+DOMAIN-SUFFIX,idqqimg.com
+DOMAIN-SUFFIX,myapp.com
+DOMAIN-SUFFIX,tenpay.com
+# 其它
 DOMAIN-SUFFIX,sellercentral.amazon.com
 DOMAIN-SUFFIX,amazon.com
 DOMAIN-SUFFIX,baidu.com
@@ -66,6 +104,52 @@ DOMAIN-SUFFIX,fedex.com
 DOMAIN-SUFFIX,fedex.com.cn
 
 # IP段匹配
+# 苹果
+IP-CIDR,17.0.0.0/8,no-resolve
+# 腾讯及微信常用国内服务器 IP 段（覆盖短连接/长连接调度节点）
+IP-CIDR,101.226.0.0/16,no-resolve
+IP-CIDR,101.227.0.0/16,no-resolve
+IP-CIDR,101.89.0.0/16,no-resolve
+IP-CIDR,101.91.0.0/16,no-resolve
+IP-CIDR,109.244.0.0/16,no-resolve
+IP-CIDR,112.60.0.0/15,no-resolve
+IP-CIDR,112.90.0.0/16,no-resolve
+IP-CIDR,113.96.0.0/16,no-resolve
+IP-CIDR,113.108.0.0/16,no-resolve
+IP-CIDR,117.135.128.0/17,no-resolve
+IP-CIDR,119.147.0.0/16,no-resolve
+IP-CIDR,120.198.192.0/18,no-resolve
+IP-CIDR,120.204.0.0/16,no-resolve
+IP-CIDR,120.232.0.0/16,no-resolve
+IP-CIDR,120.241.0.0/16,no-resolve
+IP-CIDR,121.51.0.0/16,no-resolve
+IP-CIDR,123.151.0.0/16,no-resolve
+IP-CIDR,125.39.0.0/16,no-resolve
+IP-CIDR,140.206.0.0/16,no-resolve
+IP-CIDR,140.207.0.0/16,no-resolve
+IP-CIDR,157.255.0.0/16,no-resolve
+IP-CIDR,163.177.0.0/16,no-resolve
+IP-CIDR,180.163.0.0/16,no-resolve
+IP-CIDR,182.254.0.0/16,no-resolve
+IP-CIDR,183.192.160.0/19,no-resolve
+IP-CIDR,183.232.0.0/16,no-resolve
+IP-CIDR,183.3.224.0/19,no-resolve
+IP-CIDR,183.47.96.0/19,no-resolve
+IP-CIDR,203.205.128.0/17,no-resolve
+IP-CIDR,220.249.243.0/24,no-resolve
+IP-CIDR,42.81.192.0/18,no-resolve
+IP-CIDR,43.154.0.0/16,no-resolve
+IP-CIDR,49.51.0.0/16,no-resolve
+IP-CIDR,58.246.0.0/16,no-resolve
+IP-CIDR,58.247.204.0/22,no-resolve
+IP-CIDR,58.250.128.0/17,no-resolve
+IP-CIDR,58.251.0.0/16,no-resolve
+IP-CIDR,59.36.96.0/19,no-resolve
+IP-CIDR,59.37.96.0/19,no-resolve
+IP-CIDR,61.129.0.0/16,no-resolve
+IP-CIDR,61.151.128.0/17,no-resolve
+IP-CIDR,61.241.0.0/16,no-resolve
+# 其它
 IP-CIDR,43.154.254.18/32,no-resolve
 IP-CIDR,43.154.254.0/24,no-resolve
 IP-CIDR,54.205.91.38/32,no-resolve
@@ -90,5 +174,3 @@ IP-CIDR,4.145.79.80/32,no-resolve
 IP-CIDR,140.82.114.6/32,no-resolve
 IP-CIDR,139.199.215.251/32,no-resolve
 IP-CIDR,139.199.214.202/32,no-resolve
-
-
