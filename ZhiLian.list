@@ -70,19 +70,20 @@ IP-CIDR,43.154.254.18/32,no-resolve
 IP-CIDR,43.154.254.0/24,no-resolve
 IP-CIDR,54.205.91.38/32,no-resolve
 IP-CIDR,104.18.39.59/32,no-resolve
-IP-CIDR,142.251.152.119/32,no-resolve
 IP-CIDR,50.117.27.0/24,no-resolve
 IP-CIDR,69.46.75.0/24,no-resolve
 IP-CIDR,205.164.56.0/24,no-resolve
 IP-CIDR,63.251.124.0/24,no-resolve
 IP-CIDR,43.175.7.20/32,no-resolve
 IP-CIDR,52.182.143.212/32,no-resolve
-IP-CIDR,142.251.154.119/32,no-resolve
 IP-CIDR,162.159.140.229/32,no-resolve
-IP-CIDR,142.251.215.170/32,no-resolve
+# IP-CIDR,142.251.154.119/32,no-resolve
+# IP-CIDR,142.251.215.170/32,no-resolve
+# IP-CIDR,142.251.152.119/32,no-resolve
 # IP-CIDR,142.251.151.119/32,no-resolve
+# IP-CIDR,142.251.45.10/32,no-resolve
+# 142.251.x.x 是典型的 Google（谷歌/YouTube/Gstatic）这里是直连，都注释掉
 IP-CIDR,140.82.113.26/32,no-resolve
-IP-CIDR,142.251.45.10/32,no-resolve
 IP-CIDR,17.57.145.135/32,no-resolve
 IP-CIDR,4.145.11.36/32,no-resolve
 IP-CIDR,4.145.79.80/32,no-resolve
