@@ -2,6 +2,7 @@
 # 更新：2026-11-28 13:52:00
 # 数量：310条
 # 这是我拷贝这里的。https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ProxyMedia.list
+# 用在这里  guowaimeiti: { <<: *class, url: "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ProxyMedia.list"}
 # Last updated: 2026-12-04 13:57:08
 
 # ABC
