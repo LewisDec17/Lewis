@@ -69,6 +69,5 @@ DOMAIN-SUFFIX,dig.bdurl.net
 
 
 # IP段匹配
-IP-CIDR,111.62.36.187:9681,no-resolve
-IP-CIDR,120.233.48.18:43861,no-resolve
-IP-CIDR,120.233.48.18:43861,no-resolve
+IP-CIDR,111.62.36.187/32,no-resolve
+IP-CIDR,120.233.48.18/32,no-resolve
