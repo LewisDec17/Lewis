@@ -5,17 +5,17 @@
 
 # RulesetAnchor
 
-AI.list 走美国
-Amazon.list 走直连
-Amazon_Japan.list 走日本
-Direct.list 走直连
-Foreign.list 走跟google一个节点
-Google_China.list 走跟google一个节点
-Talkatone.list 走美国
-TmallJingLing.list 走直连
-WeChat.list 走直连
-ZhiLian.list 走直连
-ZiDingYiGuiZeji.list 走海外
+#AI.list 走美国
+#Amazon.list 走直连
+#Amazon_Japan.list 走日本
+#Direct.list 走直连
+#Foreign.list 走跟google一个节点
+#Google_China.list 走跟google一个节点
+#Talkatone.list 走美国
+#TmallJingLing.list 走直连
+#WeChat.list 走直连
+#ZhiLian.list 走直连
+#ZiDingYiGuiZeji.list 走直连
 
 
 custom_proxy_group=🇭🇰 香港节点`select`(?=.*(香港|HK|Hong Kong|🇭🇰|HongKong))^((?!(游戏|剩余|流量)).)*$
