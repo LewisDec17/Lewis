@@ -1,6 +1,7 @@
-# ================= 微信 (WeChat) 规则 、2026年8月27日=================
+# ================= 微信 (WeChat) 规则 、2026.12.04 星期五=================
 
 # 1. 域名后缀匹配 (包含微信服务、微视、微信支付等)
+DOMAIN-SUFFIX,wxs.qq.com
 DOMAIN-SUFFIX,servicewechat.com
 DOMAIN-SUFFIX,wechat.com
 DOMAIN-SUFFIX,weixin.qq.com
