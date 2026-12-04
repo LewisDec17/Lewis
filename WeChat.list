@@ -1,6 +1,7 @@
-# ================= 微信 (WeChat) 规则 、2026.12.04 星期五=================
+# WeChat.list
+# ================= 微信专用规则 | 2026.12.04 =================
 
-# 1. 域名后缀匹配 (包含微信服务、微视、微信支付等)
+# 1. 微信服务及相关域名
 DOMAIN-SUFFIX,wxs.qq.com
 DOMAIN-SUFFIX,servicewechat.com
 DOMAIN-SUFFIX,wechat.com
@@ -18,7 +19,7 @@ DOMAIN-SUFFIX,gtimg.com
 DOMAIN-SUFFIX,tenpay.com
 DOMAIN-SUFFIX,qqmail.com
 
-# 2. 域名关键字匹配
+# 2. 微信相关域名关键词
 DOMAIN-KEYWORD,weixin
 DOMAIN-KEYWORD,wechat
 DOMAIN-KEYWORD,wx.qq
@@ -27,13 +28,8 @@ DOMAIN-KEYWORD,qlogo
 DOMAIN-KEYWORD,gtimg
 DOMAIN-KEYWORD,tenpay
 
-# 3. 进程匹配 (适用 iOS / macOS / Windows / Android 客户端分流)
-PROCESS-NAME,WeChat
-PROCESS-NAME,WeChat.exe
-PROCESS-NAME,WeChatApp.exe
-PROCESS-NAME,com.tencent.mm
-
-# 4. 微信常用 CDN 及核心服务 IP 段 (建议 no-resolve 避免额外 DNS 查询延迟)
+# 3. 微信相关 IP
+# 腾讯云及微信服务 IP（保留原清单）
 IP-CIDR,101.32.104.41/32,no-resolve
 IP-CIDR,101.32.104.56/32,no-resolve
 IP-CIDR,101.32.118.25/32,no-resolve
@@ -43,5 +39,8 @@ IP-CIDR,129.226.107.126/32,no-resolve
 IP-CIDR,140.207.0.0/16,no-resolve
 IP-CIDR,183.3.224.0/19,no-resolve
 IP-CIDR,183.61.0.0/16,no-resolve
-IP-CIDR,183.47.103.43/24,no-resolve
 IP-CIDR,203.205.219.0/24,no-resolve
+
+# 日志中实际观察到的微信连接 IP
+IP-CIDR,183.47.103.43/32,no-resolve
+IP-CIDR,61.151.230.185/32,no-resolve
