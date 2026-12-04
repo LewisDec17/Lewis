@@ -10,7 +10,6 @@ DOMAIN-SUFFIX,promotion.pddpic.com
 DOMAIN-SUFFIX,ad.moji.com
 DOMAIN-SUFFIX,adimg.moji.com
 DOMAIN-SUFFIX,hwam7.mojichina.com
-DOMAIN-SUFFIX,pc.moji.com
 DOMAIN-SUFFIX,cm.v3w.mojichina.com
 DOMAIN-SUFFIX,mme.mojichina.com
 DOMAIN-SUFFIX,meqt.api.moji.com
@@ -61,11 +60,6 @@ DOMAIN-SUFFIX,nbnetflow-reply-log.cn-wulanchabu.log.aliyuncs.com
 DOMAIN-SUFFIX,pangolin-sdk-toutiao1.com
 DOMAIN-SUFFIX,zijieapi.com.queniuyk.com
 DOMAIN-SUFFIX,volces.com.queniusz.com
-
-# 墨迹天气系漏网子域（日志中曾走 direct_list 直连）
-# 直接连不上网
-# DOMAIN-SUFFIX,moji.com
-# DOMAIN-SUFFIX,mojichina.com
 
 # 快手广告系漏网域名（日志中曾走 direct_list / cn_ip 直连）
 DOMAIN-SUFFIX,adkwai.com
