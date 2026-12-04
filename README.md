@@ -18,11 +18,13 @@ ZiDingYiGuiZeji.list 走直连
 
 # 规则类型,写法格式示例,适用场景与说明
 # 精确域名 (DOMAIN)
-- DOMAIN,ad.example.com,⚔️⛔ 拒绝    [或]  DOMAIN,ad.example.com
+- - DOMAIN,ad.example.com,⚔️⛔ 拒绝
+- DOMAIN,ad.example.com
 - 仅拦截这一个确切的广告子域名，误杀风险最低。
 
 # 域名后缀 (DOMAIN-SUFFIX)
 - DOMAIN-SUFFIX,pangolin-sdk-toutiao.com,⚔️⛔ 拒绝
+- DOMAIN-SUFFIX,pangolin-sdk-toutiao.com
 - 拦截该主域名及其所有子域名（如 *.pangolin-sdk-toutiao.com），适合纯广告联盟域名。
 
 # 域名关键字 (DOMAIN-KEYWORD)
