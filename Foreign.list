@@ -1,0 +1,8 @@
+# Foreign 国外网址/IP
+# Last updated: Fri, Dec 4, 2026
+
+# IP段匹配 - 海外（原日志 443 端口连接整理，去除端口后按 /32 写入）
+IP-CIDR,69.235.185.131/32,no-resolve
+IP-CIDR,3.173.21.63/32,no-resolve
+IP-CIDR,98.70.192.224/32,no-resolve
+IP-CIDR,135.149.172.176/32,no-resolve
