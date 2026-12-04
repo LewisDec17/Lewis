@@ -1,0 +1,3 @@
+# 淘宝广告数据采集拦截测试
+- DOMAIN,adashx.m.taobao.com,REJECT
+- DOMAIN,h-adashx.ut.taobao.com,REJECT
