@@ -20,6 +20,17 @@ DOMAIN-SUFFIX,ls-apple.com.akadns.net
 # 2. 苹果 IP
 IP-CIDR,17.0.0.0/8,no-resolve
 
+# 2. 腾讯类 IP
+DOMAIN-SUFFIX,weui.io
+DOMAIN-SUFFIX,weapp.me
+DOMAIN-SUFFIX,qpic.cn
+DOMAIN-SUFFIX,qlogo.cn
+DOMAIN-SUFFIX,gtimg.com
+DOMAIN-SUFFIX,gtimg.cn
+DOMAIN-SUFFIX,idqqimg.com
+DOMAIN-SUFFIX,myapp.com
+DOMAIN-SUFFIX,tenpay.com
+
 # 3. 电商、物流与业务网站
 DOMAIN-SUFFIX,sellercentral.amazon.com
 DOMAIN-SUFFIX,amazon.com
