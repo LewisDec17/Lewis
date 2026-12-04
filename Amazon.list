@@ -1,0 +1,77 @@
+# 自用
+# 更新日期：2026年12月02日 周三
+# 内容：国内直连
+
+# 卖家中心（各站点及统一欧洲入口）
+DOMAIN-SUFFIX,sellercentral.amazon.com
+DOMAIN-SUFFIX,sellercentral-europe.amazon.com
+DOMAIN-SUFFIX,sellercentral.amazon.ca
+DOMAIN-SUFFIX,sellercentral.amazon.com.mx
+DOMAIN-SUFFIX,sellercentral.amazon.com.br
+DOMAIN-SUFFIX,sellercentral.amazon.co.uk
+DOMAIN-SUFFIX,sellercentral.amazon.de
+DOMAIN-SUFFIX,sellercentral.amazon.fr
+DOMAIN-SUFFIX,sellercentral.amazon.it
+DOMAIN-SUFFIX,sellercentral.amazon.es
+DOMAIN-SUFFIX,sellercentral.amazon.nl
+DOMAIN-SUFFIX,sellercentral.amazon.se
+DOMAIN-SUFFIX,sellercentral.amazon.pl
+# DOMAIN-SUFFIX,sellercentral.amazon.co.jp
+DOMAIN-SUFFIX,sellercentral.amazon.com.au
+DOMAIN-SUFFIX,sellercentral.amazon.sg
+DOMAIN-SUFFIX,sellercentral.amazon.ae
+DOMAIN-SUFFIX,sellercentral.amazon.sa
+DOMAIN-SUFFIX,sellercentral.amazon.in
+DOMAIN-SUFFIX,sellercentral.amazon.eg
+DOMAIN-SUFFIX,sellercentral.amazon.com.tr
+
+# 亚马逊广告、品牌与卖家门户
+DOMAIN-SUFFIX,advertising.amazon.com
+DOMAIN-SUFFIX,advertising.amazon.co.uk
+DOMAIN-SUFFIX,advertising.amazon.de
+# DOMAIN-SUFFIX,advertising.amazon.co.jp
+DOMAIN-SUFFIX,brandservices.amazon.com
+DOMAIN-SUFFIX,sell.amazon.com
+DOMAIN-SUFFIX,globalselling.amazon.com
+
+# 北美与拉美购物站点
+DOMAIN-SUFFIX,amazon.com
+DOMAIN-SUFFIX,amazon.ca
+DOMAIN-SUFFIX,amazon.com.mx
+DOMAIN-SUFFIX,amazon.com.br
+
+# 欧洲购物站点
+DOMAIN-SUFFIX,amazon.co.uk
+DOMAIN-SUFFIX,amazon.de
+DOMAIN-SUFFIX,amazon.fr
+DOMAIN-SUFFIX,amazon.it
+DOMAIN-SUFFIX,amazon.es
+DOMAIN-SUFFIX,amazon.nl
+DOMAIN-SUFFIX,amazon.se
+DOMAIN-SUFFIX,amazon.pl
+DOMAIN-SUFFIX,amazon.com.be
+DOMAIN-SUFFIX,amazon.ie
+DOMAIN-SUFFIX,amazon.com.tr
+
+# 亚太与中东/非洲购物站点
+# DOMAIN-SUFFIX,amazon.co.jp
+DOMAIN-SUFFIX,amazon.com.au
+DOMAIN-SUFFIX,amazon.sg
+DOMAIN-SUFFIX,amazon.in
+DOMAIN-SUFFIX,amazon.ae
+DOMAIN-SUFFIX,amazon.sa
+DOMAIN-SUFFIX,amazon.eg
+DOMAIN-SUFFIX,amazon.co.za
+
+# 图片、媒体与静态资源
+DOMAIN-SUFFIX,media-amazon.com
+DOMAIN-SUFFIX,ssl-images-amazon.com
+DOMAIN-SUFFIX,images-amazon.com
+DOMAIN-SUFFIX,images-na.ssl-images-amazon.com
+DOMAIN-SUFFIX,images-eu.ssl-images-amazon.com
+DOMAIN-SUFFIX,images-fe.ssl-images-amazon.com
+
+# 品牌与基础设施相关域名
+DOMAIN-SUFFIX,amazon.dev
+DOMAIN-SUFFIX,amazontrust.com
+DOMAIN-SUFFIX,a2z.com
