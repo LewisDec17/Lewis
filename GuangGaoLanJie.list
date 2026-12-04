@@ -1,3 +1,4 @@
+# 拷贝 GuangGaoLanJie_class: { <<: *class, url: "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanAD.list"}
 # 本碎片只包含常见广告关键字、广告联盟。无副作用，放心使用
 # Last updated: 2026.12.04 Monday
 
