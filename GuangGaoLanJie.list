@@ -63,8 +63,9 @@ DOMAIN-SUFFIX,zijieapi.com.queniuyk.com
 DOMAIN-SUFFIX,volces.com.queniusz.com
 
 # 墨迹天气系漏网子域（日志中曾走 direct_list 直连）
-DOMAIN-SUFFIX,moji.com
-DOMAIN-SUFFIX,mojichina.com
+# 直接连不上网
+# DOMAIN-SUFFIX,moji.com
+# DOMAIN-SUFFIX,mojichina.com
 
 # 快手广告系漏网域名（日志中曾走 direct_list / cn_ip 直连）
 DOMAIN-SUFFIX,adkwai.com
