@@ -57,7 +57,27 @@ DOMAIN-SUFFIX,admonitor-feedback.cn-hangzhou.log.aliyuncs.com
 DOMAIN-SUFFIX,report-user-online-event.cn-wulanchabu.log.aliyuncs.com
 DOMAIN-SUFFIX,nbnetflow-reply-log.cn-wulanchabu.log.aliyuncs.com
 
-# -------------------------------------------------
+# 穿山甲 / 字节系漏网域名（日志中曾走 cn_domain / china_list / 自定义规则直连）
+DOMAIN-SUFFIX,pangolin-sdk-toutiao1.com
+DOMAIN-SUFFIX,zijieapi.com.queniuyk.com
+DOMAIN-SUFFIX,volces.com.queniusz.com
+
+# 墨迹天气系漏网子域（日志中曾走 direct_list 直连）
+DOMAIN-SUFFIX,moji.com
+DOMAIN-SUFFIX,mojichina.com
+
+# 快手广告系漏网域名（日志中曾走 direct_list / cn_ip 直连）
+DOMAIN-SUFFIX,adkwai.com
+DOMAIN-SUFFIX,adjs-default-scd.e.kuaishou.com
+
+# 第三方广告 / 聚合 / 归因 SDK 漏网域名
+DOMAIN-SUFFIX,1rtb.net
+DOMAIN-SUFFIX,ubixioe.com
+DOMAIN-SUFFIX,xlqeai.com
+DOMAIN-SUFFIX,ssp.iytcdn.com
+DOMAIN-SUFFIX,anythinktech.com
+
+# ============================================ # ============================================
 # 以下是直接拷贝的 2026.12.04
 
 # 域名关键字
