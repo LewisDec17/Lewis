@@ -1,6 +1,7 @@
 # Google China
 # Update Date：2026.12.04 Monday
 
+# 域名后缀匹配
 DOMAIN-SUFFIX,265.com
 DOMAIN-SUFFIX,2mdn.net
 DOMAIN-SUFFIX,alt1-mtalk.google.com
