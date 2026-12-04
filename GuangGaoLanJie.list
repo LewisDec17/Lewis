@@ -1,8 +1,13 @@
 # 本碎片只包含常见广告关键字、广告联盟。无副作用，放心使用
 # Last updated: 2026.12.04 Monday
 
+# 域名后缀
 DOMAIN-SUFFIX,adlaunch.moji.com
 DOMAIN-SUFFIX,oss4bpc.moji.com
+
+# 域名关键字
+DOMAIN-KEYWORD,adservice
+
 # 广告关键词
 DOMAIN-KEYWORD,admarvel
 DOMAIN-KEYWORD,admaster
