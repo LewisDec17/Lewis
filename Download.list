@@ -1,5 +1,9 @@
 # Download.list里的内容
+
+# 从这里拷贝过来的 https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Download.list
+# 用这这里# download_list: { <<: *class, url: "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Download.list"}
 # Update Date：2026.12.04 Monday
+
 # Mac Download
 PROCESS-NAME,aria2c.exe
 PROCESS-NAME,fdm.exe
