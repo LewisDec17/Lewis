@@ -1,8 +1,7 @@
-# 自用-走直连
-# Last updated：2026.12.03 Thursday
-# 内容：国内直连（已去重、去宽泛关键字误伤）
+# ZhiLian.list
+# ================= 自用直连规则 | 2026.12.04 =================
 
-# 域名后缀匹配 - 苹果
+# 1. 苹果域名
 DOMAIN-SUFFIX,apple.com
 DOMAIN-SUFFIX,icloud.com
 DOMAIN-SUFFIX,icloud-content.com
@@ -18,25 +17,10 @@ DOMAIN-SUFFIX,akadns.net
 DOMAIN-SUFFIX,crashlytics.com
 DOMAIN-SUFFIX,ls-apple.com.akadns.net
 
-# 域名后缀匹配 - 微信核心与静态资源 CDN
-DOMAIN-SUFFIX,weixin.qq.com
-DOMAIN-SUFFIX,wechat.com
-DOMAIN-SUFFIX,weixinbridge.com
-DOMAIN-SUFFIX,weui.io
-DOMAIN-SUFFIX,servicewechat.com
-DOMAIN-SUFFIX,weapp.me
-DOMAIN-SUFFIX,wx.qq.com
-DOMAIN-SUFFIX,wxs.qq.com
-DOMAIN-SUFFIX,weixin.com
-DOMAIN-SUFFIX,qpic.cn
-DOMAIN-SUFFIX,qlogo.cn
-DOMAIN-SUFFIX,gtimg.com
-DOMAIN-SUFFIX,gtimg.cn
-DOMAIN-SUFFIX,idqqimg.com
-DOMAIN-SUFFIX,myapp.com
-DOMAIN-SUFFIX,tenpay.com
+# 2. 苹果 IP
+IP-CIDR,17.0.0.0/8,no-resolve
 
-# 域名后缀匹配 - 电商、物流与其它直连
+# 3. 电商、物流与业务网站
 DOMAIN-SUFFIX,sellercentral.amazon.com
 DOMAIN-SUFFIX,amazon.com
 DOMAIN-SUFFIX,baidu.com
@@ -62,61 +46,14 @@ DOMAIN-SUFFIX,fedex.com
 DOMAIN-SUFFIX,fedex.com.cn
 DOMAIN-SUFFIX,tracking.nextsls.com
 
-# 精准域名关键字匹配（仅保留高辨识度词）
+# 4. 业务网站关键词
 DOMAIN-KEYWORD,chinagoods
 DOMAIN-KEYWORD,yiwugo
 DOMAIN-KEYWORD,yanwentech
 DOMAIN-KEYWORD,worldfirst
 DOMAIN-KEYWORD,tracking.nextsls
 
-# IP段匹配 - 苹果
-IP-CIDR,17.0.0.0/8,no-resolve
-
-# IP段匹配 - 腾讯及微信常用国内服务器 IP 段
-IP-CIDR,101.226.0.0/16,no-resolve
-IP-CIDR,101.227.0.0/16,no-resolve
-IP-CIDR,101.89.0.0/16,no-resolve
-IP-CIDR,101.91.0.0/16,no-resolve
-IP-CIDR,109.244.0.0/16,no-resolve
-IP-CIDR,112.60.0.0/15,no-resolve
-IP-CIDR,112.90.0.0/16,no-resolve
-IP-CIDR,113.96.0.0/16,no-resolve
-IP-CIDR,113.108.0.0/16,no-resolve
-IP-CIDR,117.135.128.0/17,no-resolve
-IP-CIDR,119.147.0.0/16,no-resolve
-IP-CIDR,120.198.192.0/18,no-resolve
-IP-CIDR,120.204.0.0/16,no-resolve
-IP-CIDR,120.232.0.0/16,no-resolve
-IP-CIDR,120.241.0.0/16,no-resolve
-IP-CIDR,121.51.0.0/16,no-resolve
-IP-CIDR,123.151.0.0/16,no-resolve
-IP-CIDR,125.39.0.0/16,no-resolve
-IP-CIDR,140.206.0.0/16,no-resolve
-IP-CIDR,140.207.0.0/16,no-resolve
-IP-CIDR,157.255.0.0/16,no-resolve
-IP-CIDR,163.177.0.0/16,no-resolve
-IP-CIDR,180.163.0.0/16,no-resolve
-IP-CIDR,182.254.0.0/16,no-resolve
-IP-CIDR,183.192.160.0/19,no-resolve
-IP-CIDR,183.232.0.0/16,no-resolve
-IP-CIDR,183.3.224.0/19,no-resolve
-IP-CIDR,183.47.96.0/19,no-resolve
-IP-CIDR,203.205.128.0/17,no-resolve
-IP-CIDR,220.249.243.0/24,no-resolve
-IP-CIDR,42.81.192.0/18,no-resolve
-IP-CIDR,43.154.0.0/16,no-resolve
-IP-CIDR,49.51.0.0/16,no-resolve
-IP-CIDR,58.246.0.0/16,no-resolve
-IP-CIDR,58.247.204.0/22,no-resolve
-IP-CIDR,58.250.128.0/17,no-resolve
-IP-CIDR,58.251.0.0/16,no-resolve
-IP-CIDR,59.36.96.0/19,no-resolve
-IP-CIDR,59.37.96.0/19,no-resolve
-IP-CIDR,61.129.0.0/16,no-resolve
-IP-CIDR,61.151.128.0/17,no-resolve
-IP-CIDR,61.241.0.0/16,no-resolve
-
-# IP段匹配 - 其它补充直连
+# 5. 其它补充直连 IP
 IP-CIDR,54.205.91.38/32,no-resolve
 IP-CIDR,104.18.39.59/32,no-resolve
 IP-CIDR,50.117.27.0/24,no-resolve
@@ -126,13 +63,15 @@ IP-CIDR,63.251.124.0/24,no-resolve
 IP-CIDR,43.175.7.20/32,no-resolve
 IP-CIDR,52.182.143.212/32,no-resolve
 IP-CIDR,162.159.140.229/32,no-resolve
-# （142.251.x.x 谷歌境外段已保持注释）
+
+# Google IP 保持注释，不走直连
 # IP-CIDR,142.251.154.119/32,no-resolve
 # IP-CIDR,142.251.215.170/32,no-resolve
 # IP-CIDR,142.251.152.119/32,no-resolve
 # IP-CIDR,142.251.151.119/32,no-resolve
 # IP-CIDR,142.251.45.10/32,no-resolve
-# 142.251.x.x 是典型的 Google（谷歌/YouTube/Gstatic）这里是直连，都注释掉
+
+# GitHub 等其它指定 IP
 IP-CIDR,140.82.113.26/32,no-resolve
 IP-CIDR,17.57.145.135/32,no-resolve
 IP-CIDR,4.145.11.36/32,no-resolve
@@ -141,10 +80,12 @@ IP-CIDR,140.82.114.6/32,no-resolve
 IP-CIDR,139.199.215.251/32,no-resolve
 IP-CIDR,139.199.214.202/32,no-resolve
 
-# IP段匹配 - 国内（原日志 993 / 443 端口连接整理，去除端口后按 /32 写入）
+# 6. 原日志中整理的其它指定 IP
 IP-CIDR,40.104.201.242/32,no-resolve
 IP-CIDR,40.104.69.18/32,no-resolve
 IP-CIDR,54.235.116.73/32,no-resolve
 IP-CIDR,52.8.177.86/32,no-resolve
 IP-CIDR,104.18.28.234/32,no-resolve
+
+# DNS 1.1.1.1 保持注释
 # IP-CIDR,1.1.1.1/32,no-resolve
