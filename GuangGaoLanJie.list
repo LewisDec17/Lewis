@@ -1,9 +1,17 @@
 # 本碎片只包含常见广告关键字、广告联盟。无副作用，放心使用
 # Last updated: 2026.12.04 Monday
 
-# 域名后缀
+# 墨迹天气开屏广告控制、素材 CDN 与常见推广接口
 DOMAIN-SUFFIX,adlaunch.moji.com
 DOMAIN-SUFFIX,oss4bpc.moji.com
+DOMAIN-SUFFIX,fcard.api.moji.com
+DOMAIN-SUFFIX,promotion.pddpic.com
+DOMAIN-SUFFIX,ad.moji.com
+DOMAIN-SUFFIX,adimg.moji.com
+DOMAIN-KEYWORD,adlaunch
+
+# 关联跳转/促销素材（按需保留或注释，避免误拦正常购物链接）
+DOMAIN-SUFFIX,promotion.pddpic.com
 
 # 域名关键字
 DOMAIN-KEYWORD,adservice
