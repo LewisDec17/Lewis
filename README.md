@@ -5,8 +5,10 @@
 
 # RulesetAnchor
 
-#  AI.list 走美国
-#  Amazon.list 走直连
+AI.list 走美国
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Amazon.list 走直连
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 #  Amazon_Japan.list 走日本
 #  Direct.list 走直连
 # Foreign.list 走跟google一个节点
