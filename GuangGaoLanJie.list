@@ -9,10 +9,56 @@ DOMAIN-SUFFIX,fcard.api.moji.com
 DOMAIN-SUFFIX,promotion.pddpic.com
 DOMAIN-SUFFIX,ad.moji.com
 DOMAIN-SUFFIX,adimg.moji.com
+DOMAIN-SUFFIX,hwam7.mojichina.com
+DOMAIN-SUFFIX,pc.moji.com
+DOMAIN-SUFFIX,cm.v3w.mojichina.com
+DOMAIN-SUFFIX,mme.mojichina.com
+DOMAIN-SUFFIX,meqt.api.moji.com
+DOMAIN-SUFFIX,uupt.api.moji.com
+DOMAIN-SUFFIX,mme.api.moji.com
+DOMAIN-SUFFIX,msg.api.moji.com
+DOMAIN-SUFFIX,idx.api.moji.com
+DOMAIN-SUFFIX,ugc.api.moji.com
+DOMAIN-SUFFIX,logd.api.moji.com
+DOMAIN-SUFFIX,mcscnf.api.moji.com
+DOMAIN-SUFFIX,sswebjs.api.moji.com
+
 DOMAIN-KEYWORD,adlaunch
 
 # 关联跳转/促销素材（按需保留或注释，避免误拦正常购物链接）
 DOMAIN-SUFFIX,promotion.pddpic.com
+
+# 穿山甲 / 字节广告与监控
+DOMAIN-SUFFIX,api-access.pangolin-sdk-toutiao.com
+DOMAIN-SUFFIX,sf3-fe-tos.pglstatp-toutiao.com
+DOMAIN-SUFFIX,p3-be-pack-sign.pglstatp-toutiao.com
+DOMAIN-SUFFIX,log-api.pangolin-sdk-toutiao-b.com.bytedns1.com
+DOMAIN-SUFFIX,mssdk.volces.com.queniusz.com
+DOMAIN-SUFFIX,analytics.oceanengine.com.bytedns1.com
+
+# 腾讯广告 / 广点通
+DOMAIN-SUFFIX,sdk.e.qq.com
+DOMAIN-SUFFIX,sdkquic.e.qq.com
+DOMAIN-SUFFIX,mi.gdt.qq.com
+DOMAIN-SUFFIX,v2mi.gdt.qq.com
+
+# 阿里妈妈 / Tanx / 友盟 / 个推
+DOMAIN-SUFFIX,et.tanx.com
+DOMAIN-SUFFIX,sdk-config.tanx.com
+DOMAIN-SUFFIX,alog-default.umeng.com
+DOMAIN-SUFFIX,utoken.umeng.com
+DOMAIN-SUFFIX,errnewlog.umeng.com.gds.alibabadns.com
+DOMAIN-SUFFIX,c-hzgt2.getui.com
+DOMAIN-SUFFIX,talk.bz.getui.com
+DOMAIN-SUFFIX,ztoken.uyunad.com
+
+# 阿里云日志反馈
+DOMAIN-SUFFIX,admonitor-feedback.cn-hangzhou.log.aliyuncs.com
+DOMAIN-SUFFIX,report-user-online-event.cn-wulanchabu.log.aliyuncs.com
+DOMAIN-SUFFIX,nbnetflow-reply-log.cn-wulanchabu.log.aliyuncs.com
+
+# -------------------------------------------------
+# 以下是直接拷贝的 2026.12.04
 
 # 域名关键字
 DOMAIN-KEYWORD,adservice
