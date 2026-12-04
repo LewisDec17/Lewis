@@ -2,6 +2,17 @@
 # Update Date：2026.12.04 Monday
 
 # 域名关键字
+
+# 内容: Muse 相关域名与分流规则（多场景参考模板）
+DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,meta.com
+DOMAIN-SUFFIX,fbcdn.net
+DOMAIN-SUFFIX,muse.mu
+DOMAIN-SUFFIX,muse.jhu.edu
+DOMAIN-SUFFIX,musescore.com
+DOMAIN-SUFFIX,musescore.org
+DOMAIN-KEYWORD,muse.ai
+
 # 域名关键字匹配# AI / X (Twitter / Grok) 分流规则
 DOMAIN-KEYWORD,openai
 DOMAIN-KEYWORD,anthropic
