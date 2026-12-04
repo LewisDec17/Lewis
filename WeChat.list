@@ -17,8 +17,15 @@ DOMAIN-SUFFIX,wxs.qq.com
 # 2. 微信图片及静态资源 CDN
 DOMAIN-SUFFIX,qpic.cn
 DOMAIN-SUFFIX,qlogo.cn
-DOMAIN-SUFFIX,gtimg.cn
-DOMAIN-SUFFIX,gtimg.com
+# DOMAIN-SUFFIX,gtimg.cn
+# DOMAIN-SUFFIX,gtimg.com
+DOMAIN-SUFFIX,tianquan.gtimg.cn
+DOMAIN-SUFFIX,miniapp.gtimg.cn
+DOMAIN-SUFFIX,gckuikly.gtimg.cn
+DOMAIN-SUFFIX,y.gtimg.cn
+DOMAIN-SUFFIX,qqai.gtimg.com
+DOMAIN-SUFFIX,qqmc.gtimg.com
+DOMAIN-SUFFIX,i.gtimg.cn
 
 # 3. 微信支付及相关服务
 DOMAIN-SUFFIX,tenpay.com
