@@ -139,3 +139,11 @@ IP-CIDR,4.145.79.80/32,no-resolve
 IP-CIDR,140.82.114.6/32,no-resolve
 IP-CIDR,139.199.215.251/32,no-resolve
 IP-CIDR,139.199.214.202/32,no-resolve
+
+# IP段匹配 - 国内（原日志 993 / 443 端口连接整理，去除端口后按 /32 写入）
+IP-CIDR,40.104.201.242/32,no-resolve
+IP-CIDR,40.104.69.18/32,no-resolve
+IP-CIDR,54.235.116.73/32,no-resolve
+IP-CIDR,52.8.177.86/32,no-resolve
+IP-CIDR,104.18.28.234/32,no-resolve
+IP-CIDR,1.1.1.1/32,no-resolve
