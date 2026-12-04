@@ -2,6 +2,9 @@
 # WeChat.list
 # ================= 微信规则 | 2026.12.04 =================
 
+# 1. 顺丰核心服务域名
+DOMAIN-SUFFIX,sf-express.com
+
 # 1. 微信核心服务域名
 DOMAIN-SUFFIX,wechat.com
 DOMAIN-SUFFIX,weixin.qq.com
