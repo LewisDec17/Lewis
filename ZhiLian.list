@@ -72,10 +72,10 @@ IP-CIDR,162.159.140.229/32,no-resolve
 # IP-CIDR,142.251.45.10/32,no-resolve
 
 # GitHub 等其它指定 IP
-IP-CIDR,140.82.113.26/32,no-resolve
 IP-CIDR,17.57.145.135/32,no-resolve
 IP-CIDR,4.145.11.36/32,no-resolve
 IP-CIDR,4.145.79.80/32,no-resolve
+IP-CIDR,140.82.113.26/32,no-resolve
 IP-CIDR,140.82.114.6/32,no-resolve
 IP-CIDR,139.199.215.251/32,no-resolve
 IP-CIDR,139.199.214.202/32,no-resolve
