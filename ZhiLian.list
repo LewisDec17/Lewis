@@ -116,7 +116,7 @@ IP-CIDR,61.129.0.0/16,no-resolve
 IP-CIDR,61.151.128.0/17,no-resolve
 IP-CIDR,61.241.0.0/16,no-resolve
 
-# IP段匹配 - 其它补充直连（142.251.x.x 谷歌境外段已保持注释）
+# IP段匹配 - 其它补充直连
 IP-CIDR,54.205.91.38/32,no-resolve
 IP-CIDR,104.18.39.59/32,no-resolve
 IP-CIDR,50.117.27.0/24,no-resolve
@@ -126,6 +126,7 @@ IP-CIDR,63.251.124.0/24,no-resolve
 IP-CIDR,43.175.7.20/32,no-resolve
 IP-CIDR,52.182.143.212/32,no-resolve
 IP-CIDR,162.159.140.229/32,no-resolve
+# （142.251.x.x 谷歌境外段已保持注释）
 # IP-CIDR,142.251.154.119/32,no-resolve
 # IP-CIDR,142.251.215.170/32,no-resolve
 # IP-CIDR,142.251.152.119/32,no-resolve
