@@ -1,0 +1,18 @@
+# 自用
+# 更新日期：2026年12月02日 周三
+# 内容：日本亚马逊（买家与卖家）
+
+# 日本亚马逊买家主站
+DOMAIN-SUFFIX,amazon.co.jp
+
+# 日本亚马逊卖家中心与广告
+DOMAIN-SUFFIX,sellercentral-japan.amazon.com
+DOMAIN-SUFFIX,sellercentral.amazon.co.jp
+DOMAIN-SUFFIX,advertising.amazon.co.jp
+DOMAIN-SUFFIX,advertise.amazon.co.jp
+
+# 图片、媒体与静态资源（通用及远东/日本相关）
+DOMAIN-SUFFIX,media-amazon.com
+DOMAIN-SUFFIX,ssl-images-amazon.com
+DOMAIN-SUFFIX,images-amazon.com
+DOMAIN-SUFFIX,images-fe.ssl-images-amazon.com

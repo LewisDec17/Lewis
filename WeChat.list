@@ -1,0 +1,59 @@
+
+# WeChat.list
+# ================= 微信规则 | 2026.12.04 =================
+
+# 1. 顺丰核心服务域名
+DOMAIN-SUFFIX,sf-express.com
+
+# 1. 微信核心服务域名
+DOMAIN-SUFFIX,wechat.com
+DOMAIN-SUFFIX,weixin.qq.com
+DOMAIN-SUFFIX,weixinbridge.com
+DOMAIN-SUFFIX,servicewechat.com
+DOMAIN-SUFFIX,wechatlegal.info
+DOMAIN-SUFFIX,wechatpay.com
+DOMAIN-SUFFIX,wx.qq.com
+DOMAIN-SUFFIX,wx2.qq.com
+DOMAIN-SUFFIX,wx8.qq.com
+DOMAIN-SUFFIX,wxs.qq.com
+
+# 2. 微信图片及静态资源 CDN
+DOMAIN-SUFFIX,qpic.cn
+DOMAIN-SUFFIX,qlogo.cn
+# DOMAIN-SUFFIX,gtimg.cn
+# DOMAIN-SUFFIX,gtimg.com
+DOMAIN-SUFFIX,tianquan.gtimg.cn
+DOMAIN-SUFFIX,miniapp.gtimg.cn
+DOMAIN-SUFFIX,gckuikly.gtimg.cn
+DOMAIN-SUFFIX,y.gtimg.cn
+DOMAIN-SUFFIX,qqai.gtimg.com
+DOMAIN-SUFFIX,qqmc.gtimg.com
+DOMAIN-SUFFIX,i.gtimg.cn
+
+# 3. 微信支付及相关服务
+DOMAIN-SUFFIX,tenpay.com
+
+# 4. 微信邮箱相关
+DOMAIN-SUFFIX,qqmail.com
+
+# 5. 微信域名关键词
+DOMAIN-KEYWORD,weixin
+DOMAIN-KEYWORD,wechat
+DOMAIN-KEYWORD,wx.qq
+DOMAIN-KEYWORD,qpic
+DOMAIN-KEYWORD,qlogo
+DOMAIN-KEYWORD,tenpay
+
+# 6. 微信常用 CDN 及服务 IP
+IP-CIDR,101.32.104.41/32,no-resolve
+IP-CIDR,101.32.104.56/32,no-resolve
+IP-CIDR,101.32.118.25/32,no-resolve
+IP-CIDR,101.32.133.209/32,no-resolve
+IP-CIDR,129.226.3.47/32,no-resolve
+IP-CIDR,129.226.107.126/32,no-resolve
+
+IP-CIDR,140.207.0.0/16,no-resolve
+IP-CIDR,183.3.224.0/19,no-resolve
+IP-CIDR,183.61.0.0/16,no-resolve
+IP-CIDR,183.47.103.0/24,no-resolve
+IP-CIDR,203.205.219.0/24,no-resolve

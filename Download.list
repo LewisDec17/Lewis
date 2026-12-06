@@ -1,0 +1,29 @@
+# Download.list里的内容
+# unsupported rule type: URL-REGEX：当前规则集里包含 URL-REGEX 规则，而 classical 规则集或当前 mihomo 配置不支持该类型，会被直接跳过导致对应规则不生效。
+# 要抒把URL-REGEX 全部删除或注释掉
+# 从这里拷贝过来的 https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Download.list
+# 用这这里# download_list: { <<: *class, url: "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Download.list"}
+# Update Date：2026.12.04 Monday
+
+# Mac Download
+PROCESS-NAME,aria2c.exe
+PROCESS-NAME,fdm.exe
+PROCESS-NAME,Folx.exe
+PROCESS-NAME,NetTransport.exe
+PROCESS-NAME,Thunder.exe
+PROCESS-NAME,Transmission.exe
+PROCESS-NAME,uTorrent.exe
+PROCESS-NAME,WebTorrent.exe
+PROCESS-NAME,WebTorrent Helper.exe
+PROCESS-NAME,qbittorrent.exe
+# bt
+DOMAIN-SUFFIX,smtp
+DOMAIN-KEYWORD,aria2
+# XunLei
+PROCESS-NAME,DownloadService.exe
+# 360
+# Tencent Weiyun
+PROCESS-NAME,Weiyun.exe
+#Baidu disk
+PROCESS-NAME,baidunetdisk.exe
+# Xbox
