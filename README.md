@@ -52,3 +52,9 @@ custom_proxy_group=⭐ 台湾故转`fallback`!!GROUPID=!0!!(台湾|台灣|台|�
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 “)(?!.*(” 包含后面的
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+https://github.com/LewisDec17/Lewis/commits/Shadowrocket  
+https://github.com/LewisDec17/Lewis/commits/RulesetAnchor  
+https://github.com/LewisDec17/Lewis/commits/main  
+
