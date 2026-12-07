@@ -4,13 +4,22 @@
 # Last updated: 2026.12.07 Monday
 
 # ==========================================
-# 百度广告及广告素材
+# 百度广告及广告素材（含百度网盘相关）
 # ==========================================
 DOMAIN,mobads.baidu.com
 DOMAIN,mobads-logs.baidu.com
 DOMAIN,mobads-pre-config.cdn.bcebos.com
 DOMAIN,nadvideo2.baidu.com
 DOMAIN,wn.pos.baidu.com
+DOMAIN,als.baidu.com
+DOMAIN,cpro.baidu.com
+DOMAIN,pos.baidu.com
+DOMAIN,dup.baidustatic.com
+DOMAIN,nsclick.baidu.com
+DOMAIN,api-nxs-v4.mentamob.com
+DOMAIN,api-v3.mentamob.com
+DOMAIN,sdk-track.66mobi.com
+DOMAIN,tstatic.66mobi.com
 
 # ==========================================
 # 京东联盟推广点击追踪
@@ -22,6 +31,8 @@ DOMAIN,union-click.jd.com,REJECT
 # ==========================================
 DOMAIN,apmplus.volces.com
 DOMAIN,tnc3-alisc1.zijieapi.com
+DOMAIN,ad.toutiao.com
+DOMAIN,i.snssdk.com
 DOMAIN-SUFFIX,api-access.pangolin-sdk-toutiao.com
 DOMAIN-SUFFIX,sf3-fe-tos.pglstatp-toutiao.com
 DOMAIN-SUFFIX,p3-be-pack-sign.pglstatp-toutiao.com
@@ -31,13 +42,23 @@ DOMAIN-SUFFIX,analytics.oceanengine.com.bytedns1.com
 DOMAIN-SUFFIX,pangolin-sdk-toutiao1.com
 DOMAIN-SUFFIX,zijieapi.com.queniuyk.com
 DOMAIN-SUFFIX,volces.com.queniusz.com
+DOMAIN-SUFFIX,pglstatp-toutiao.com
+DOMAIN-SUFFIX,pangolin-sdk-toutiao.com
+DOMAIN-SUFFIX,ib.snssdk.com
+DOMAIN-SUFFIX,mon.snssdk.com
+DOMAIN-SUFFIX,mcs.snssdk.com
+DOMAIN-SUFFIX,toutiao.com.gds.alibabadns.com
 
 # ==========================================
-# 阿里系（阿里妈妈 / Tanx / 友盟 / 阿里云日志）
+# 阿里系（阿里妈妈 / Tanx / 友盟 / 阿里云日志 / 淘宝）
 # ==========================================
 DOMAIN,hc-ssp.sm.cn
 DOMAIN,cnlogs.umengcloud.com
 DOMAIN,ulogs.umengcloud.com
+DOMAIN,atanx.alicdn.com
+DOMAIN,atanx2.alicdn.com
+DOMAIN,acjs.aliyun.com
+DOMAIN,h-adashx.ut.taobao.com
 DOMAIN-SUFFIX,et.tanx.com
 DOMAIN-SUFFIX,sdk-config.tanx.com
 DOMAIN-SUFFIX,alog-default.umeng.com
@@ -70,10 +91,24 @@ DOMAIN-SUFFIX,adjs-default-scd.e.kuaishou.com
 # ==========================================
 # 腾讯广告 / 广点通
 # ==========================================
+DOMAIN,pgdt.gtimg.cn
+DOMAIN,ttc.gdt.qq.com
+DOMAIN,win.gdt.qq.com
 DOMAIN-SUFFIX,sdk.e.qq.com
 DOMAIN-SUFFIX,sdkquic.e.qq.com
 DOMAIN-SUFFIX,mi.gdt.qq.com
 DOMAIN-SUFFIX,v2mi.gdt.qq.com
+DOMAIN-SUFFIX,gdt.qq.com
+DOMAIN-SUFFIX,e.qq.com
+
+# ==========================================
+# 手机厂商 / 应用商店广告（华为 / OPPO / 小米）
+# ==========================================
+DOMAIN-SUFFIX,ads.huawei.com
+DOMAIN-SUFFIX,adx.ads.oppomobile.com
+DOMAIN-SUFFIX,adsfs.oppomobile.com
+DOMAIN-SUFFIX,api.ad.xiaomi.com
+DOMAIN-SUFFIX,sdkconfig.ad.xiaomi.com
 
 # ==========================================
 # 墨迹天气
@@ -116,6 +151,16 @@ DOMAIN-SUFFIX,c-hzgt2.getui.com
 DOMAIN-SUFFIX,talk.bz.getui.com
 
 # ==========================================
+# 途虎养车
+# ==========================================
+DOMAIN,mkt-advertisement.tuhu.cn
+
+# ==========================================
+# 乔安（Jooan 监控类 App）
+# ==========================================
+DOMAIN,ad.jooancloud.com
+
+# ==========================================
 # 第三方广告联盟 / 竞价 / 聚合 SDK
 # ==========================================
 DOMAIN,v66-ad.ndcjl.com
@@ -124,12 +169,26 @@ DOMAIN,ssp.1rtb.com
 DOMAIN,ad-api.adn-plus.com.cn
 DOMAIN,api.mobrtb.com
 DOMAIN,bj-td-menta-01-callback.advlion.com
+DOMAIN,ads-bid.leadmoad.com
+DOMAIN,adsbid.leadmoad.com
+DOMAIN,adxbid.leadmoad.com
+DOMAIN,sdk.adx.adwangmai.com
+DOMAIN,sdk-cfg.adx.adwangmai.com
+DOMAIN,s.funlinkads.com
+DOMAIN,t.funlinkads.com
+DOMAIN,cpc-service-square.yunxish.com
+DOMAIN,sdk.zhangyuyidong.cn
+DOMAIN,sdklog.zhangyuyidong.cn
+DOMAIN,cpc-service-square.iggrowth.cn
 DOMAIN-SUFFIX,ztoken.uyunad.com
 DOMAIN-SUFFIX,1rtb.net
 DOMAIN-SUFFIX,ubixioe.com
 DOMAIN-SUFFIX,xlqeai.com
 DOMAIN-SUFFIX,ssp.iytcdn.com
 DOMAIN-SUFFIX,anythinktech.com
+DOMAIN-SUFFIX,sigmob.cn
+DOMAIN-SUFFIX,ksadlink.com
+DOMAIN-SUFFIX,gromore.cn
 
 # 以上是自己编写的 2026.12.07
 # ============================================ # ============================================
