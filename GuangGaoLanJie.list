@@ -3,26 +3,11 @@
 # Last updated: 2026.12.04 Monday
 
 # 墨迹天气开屏广告控制、素材 CDN 与常见推广接口
-DOMAIN-SUFFIX,adlaunch.moji.com
-DOMAIN-SUFFIX,oss4bpc.moji.com
-DOMAIN-SUFFIX,fcard.api.moji.com
-DOMAIN-SUFFIX,promotion.pddpic.com
-DOMAIN-SUFFIX,ad.moji.com
-DOMAIN-SUFFIX,adimg.moji.com
-DOMAIN-SUFFIX,hwam7.mojichina.com
-DOMAIN-SUFFIX,cm.v3w.mojichina.com
-DOMAIN-SUFFIX,mme.mojichina.com
-DOMAIN-SUFFIX,meqt.api.moji.com
-DOMAIN-SUFFIX,uupt.api.moji.com
-DOMAIN-SUFFIX,mme.api.moji.com
-DOMAIN-SUFFIX,msg.api.moji.com
-DOMAIN-SUFFIX,idx.api.moji.com
-DOMAIN-SUFFIX,ugc.api.moji.com
-DOMAIN-SUFFIX,logd.api.moji.com
-DOMAIN-SUFFIX,mcscnf.api.moji.com
-DOMAIN-SUFFIX,sswebjs.api.moji.com
-
-DOMAIN-KEYWORD,adlaunch
+# 墨迹天气：精准拦截广告入口及广告追踪
+DOMAIN,adlaunch.moji.com
+DOMAIN,ad.moji.com
+DOMAIN,adimg.moji.com
+DOMAIN-SUFFIX,log.moji.com
 
 # 关联跳转/促销素材（按需保留或注释，避免误拦正常购物链接）
 DOMAIN-SUFFIX,promotion.pddpic.com
@@ -75,8 +60,7 @@ DOMAIN-SUFFIX,anythinktech.com
 # ============================================ # ============================================
 # 以下是直接拷贝的 2026.12.04
 
-# 域名关键字
-DOMAIN-KEYWORD,adservice
+# 本碎片只包含常见广告关键字、广告联盟。无副作用，放心使用
 
 # 广告关键词
 DOMAIN-KEYWORD,admarvel
