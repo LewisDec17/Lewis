@@ -1,63 +1,132 @@
 # 拷贝 GuangGaoLanJie_class: { <<: *class, url: "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanAD.list"}
 # 源 https://github.com/ACL4SSR/ACL4SSR/blob/master/Clash/BanAD.list
 # 本碎片只包含常见广告关键字、广告联盟。无副作用，放心使用
-# Last updated: 2026.12.04 Monday
+# Last updated: 2026.12.07 Monday
 
-# 墨迹天气开屏广告控制、素材 CDN 与常见推广接口
-# 墨迹天气：精准拦截广告入口及广告追踪
-DOMAIN,adlaunch.moji.com
-DOMAIN,ad.moji.com
-DOMAIN,adimg.moji.com
-DOMAIN-SUFFIX,log.moji.com
+# ==========================================
+# 百度广告及广告素材
+# ==========================================
+DOMAIN,mobads.baidu.com
+DOMAIN,mobads-logs.baidu.com
+DOMAIN,mobads-pre-config.cdn.bcebos.com
+DOMAIN,nadvideo2.baidu.com,REJECT
+DOMAIN,wn.pos.baidu.com,REJECT
 
-# 关联跳转/促销素材（按需保留或注释，避免误拦正常购物链接）
-DOMAIN-SUFFIX,promotion.pddpic.com
-
-# 穿山甲 / 字节广告与监控
+# ==========================================
+# 字节跳动 / 穿山甲 / 巨量引擎
+# ==========================================
+DOMAIN,apmplus.volces.com
+DOMAIN,tnc3-alisc1.zijieapi.com
 DOMAIN-SUFFIX,api-access.pangolin-sdk-toutiao.com
 DOMAIN-SUFFIX,sf3-fe-tos.pglstatp-toutiao.com
 DOMAIN-SUFFIX,p3-be-pack-sign.pglstatp-toutiao.com
 DOMAIN-SUFFIX,log-api.pangolin-sdk-toutiao-b.com.bytedns1.com
 DOMAIN-SUFFIX,mssdk.volces.com.queniusz.com
 DOMAIN-SUFFIX,analytics.oceanengine.com.bytedns1.com
+DOMAIN-SUFFIX,pangolin-sdk-toutiao1.com
+DOMAIN-SUFFIX,zijieapi.com.queniuyk.com
+DOMAIN-SUFFIX,volces.com.queniusz.com
 
-# 腾讯广告 / 广点通
-DOMAIN-SUFFIX,sdk.e.qq.com
-DOMAIN-SUFFIX,sdkquic.e.qq.com
-DOMAIN-SUFFIX,mi.gdt.qq.com
-DOMAIN-SUFFIX,v2mi.gdt.qq.com
-
-# 阿里妈妈 / Tanx / 友盟 / 个推
+# ==========================================
+# 阿里系（阿里妈妈 / Tanx / 友盟 / 阿里云日志）
+# ==========================================
+DOMAIN,hc-ssp.sm.cn
+DOMAIN,cnlogs.umengcloud.com
+DOMAIN,ulogs.umengcloud.com
 DOMAIN-SUFFIX,et.tanx.com
 DOMAIN-SUFFIX,sdk-config.tanx.com
 DOMAIN-SUFFIX,alog-default.umeng.com
 DOMAIN-SUFFIX,utoken.umeng.com
 DOMAIN-SUFFIX,errnewlog.umeng.com.gds.alibabadns.com
-DOMAIN-SUFFIX,c-hzgt2.getui.com
-DOMAIN-SUFFIX,talk.bz.getui.com
-DOMAIN-SUFFIX,ztoken.uyunad.com
-
-# 阿里云日志反馈
 DOMAIN-SUFFIX,admonitor-feedback.cn-hangzhou.log.aliyuncs.com
 DOMAIN-SUFFIX,report-user-online-event.cn-wulanchabu.log.aliyuncs.com
 DOMAIN-SUFFIX,nbnetflow-reply-log.cn-wulanchabu.log.aliyuncs.com
 
-# 穿山甲 / 字节系漏网域名（日志中曾走 cn_domain / china_list / 自定义规则直连）
-DOMAIN-SUFFIX,pangolin-sdk-toutiao1.com
-DOMAIN-SUFFIX,zijieapi.com.queniuyk.com
-DOMAIN-SUFFIX,volces.com.queniusz.com
+# ==========================================
+# 新浪微博广告及广告追踪
+# ==========================================
+DOMAIN,adstrategy.biz.weibo.com,REJECT
+DOMAIN,brandvideo.biz.weibo.com,REJECT
+DOMAIN,kadmimage.biz.weibo.com,REJECT
+DOMAIN,sdkclick.biz.weibo.com,REJECT
+DOMAIN,sdkaction.biz.weibo.com,REJECT
+DOMAIN,sdkmonitor.biz.weibo.com,REJECT
 
-# 快手广告系漏网域名（日志中曾走 direct_list / cn_ip 直连）
+# ==========================================
+# 快手广告及日志
+# ==========================================
+DOMAIN,gdfp.gifshow.com
+DOMAIN,p2-ad.adbkwai.com
+DOMAIN,open.e.kuaishou.com
+DOMAIN,log-sdk.ksapisrv.com
 DOMAIN-SUFFIX,adkwai.com
 DOMAIN-SUFFIX,adjs-default-scd.e.kuaishou.com
 
-# 第三方广告 / 聚合 / 归因 SDK 漏网域名
+# ==========================================
+# 腾讯广告 / 广点通
+# ==========================================
+DOMAIN-SUFFIX,sdk.e.qq.com
+DOMAIN-SUFFIX,sdkquic.e.qq.com
+DOMAIN-SUFFIX,mi.gdt.qq.com
+DOMAIN-SUFFIX,v2mi.gdt.qq.com
+
+# ==========================================
+# 墨迹天气
+# ==========================================
+DOMAIN,adlaunch.moji.com
+DOMAIN,ad.moji.com
+DOMAIN,adimg.moji.com
+DOMAIN-SUFFIX,log.moji.com
+
+# ==========================================
+# 万年历（随身云 / 中华万年历）
+# ==========================================
+DOMAIN,ad.51wnl-cq.com
+DOMAIN,adn.51wnl-cq.com
+DOMAIN,dspad.51wnl-cq.com
+DOMAIN,log-dmp.suishenyun.cn,REJECT
+DOMAIN,log-dmp.weilitoutiao.net,REJECT
+
+# ==========================================
+# Weliads 广告
+# ==========================================
+DOMAIN,log-wlad.weliads.com
+DOMAIN,wlad-sdk.weliads.com
+DOMAIN,wlad-ssp.weliads.com
+
+# ==========================================
+# 拼多多（关联跳转 / 促销素材，按需保留）
+# ==========================================
+DOMAIN-SUFFIX,promotion.pddpic.com
+
+# ==========================================
+# 萤石云（海康威视）
+# ==========================================
+DOMAIN,adx.ys7.com,REJECT
+
+# ==========================================
+# 个推（推送与广告）
+# ==========================================
+DOMAIN-SUFFIX,c-hzgt2.getui.com
+DOMAIN-SUFFIX,talk.bz.getui.com
+
+# ==========================================
+# 第三方广告联盟 / 竞价 / 聚合 SDK
+# ==========================================
+DOMAIN,v66-ad.ndcjl.com
+DOMAIN,sdk.beizi.biz
+DOMAIN,ssp.1rtb.com
+DOMAIN,ad-api.adn-plus.com.cn
+DOMAIN,api.mobrtb.com,REJECT
+DOMAIN,bj-td-menta-01-callback.advlion.com,REJECT
+DOMAIN-SUFFIX,ztoken.uyunad.com
 DOMAIN-SUFFIX,1rtb.net
 DOMAIN-SUFFIX,ubixioe.com
 DOMAIN-SUFFIX,xlqeai.com
 DOMAIN-SUFFIX,ssp.iytcdn.com
 DOMAIN-SUFFIX,anythinktech.com
 
+# 以上是自己编写的 2026.12.07
 # ============================================ # ============================================
 # 以下是直接拷贝的 2026.12.04
 
