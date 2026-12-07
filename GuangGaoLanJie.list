@@ -9,8 +9,8 @@
 DOMAIN,mobads.baidu.com
 DOMAIN,mobads-logs.baidu.com
 DOMAIN,mobads-pre-config.cdn.bcebos.com
-DOMAIN,nadvideo2.baidu.com,REJECT
-DOMAIN,wn.pos.baidu.com,REJECT
+DOMAIN,nadvideo2.baidu.com
+DOMAIN,wn.pos.baidu.com
 
 # ==========================================
 # 字节跳动 / 穿山甲 / 巨量引擎
@@ -45,12 +45,12 @@ DOMAIN-SUFFIX,nbnetflow-reply-log.cn-wulanchabu.log.aliyuncs.com
 # ==========================================
 # 新浪微博广告及广告追踪
 # ==========================================
-DOMAIN,adstrategy.biz.weibo.com,REJECT
-DOMAIN,brandvideo.biz.weibo.com,REJECT
-DOMAIN,kadmimage.biz.weibo.com,REJECT
-DOMAIN,sdkclick.biz.weibo.com,REJECT
-DOMAIN,sdkaction.biz.weibo.com,REJECT
-DOMAIN,sdkmonitor.biz.weibo.com,REJECT
+DOMAIN,adstrategy.biz.weibo.com
+DOMAIN,brandvideo.biz.weibo.com
+DOMAIN,kadmimage.biz.weibo.com
+DOMAIN,sdkclick.biz.weibo.com
+DOMAIN,sdkaction.biz.weibo.com
+DOMAIN,sdkmonitor.biz.weibo.com
 
 # ==========================================
 # 快手广告及日志
@@ -84,8 +84,8 @@ DOMAIN-SUFFIX,log.moji.com
 DOMAIN,ad.51wnl-cq.com
 DOMAIN,adn.51wnl-cq.com
 DOMAIN,dspad.51wnl-cq.com
-DOMAIN,log-dmp.suishenyun.cn,REJECT
-DOMAIN,log-dmp.weilitoutiao.net,REJECT
+DOMAIN,log-dmp.suishenyun.cn
+DOMAIN,log-dmp.weilitoutiao.net
 
 # ==========================================
 # Weliads 广告
@@ -102,7 +102,7 @@ DOMAIN-SUFFIX,promotion.pddpic.com
 # ==========================================
 # 萤石云（海康威视）
 # ==========================================
-DOMAIN,adx.ys7.com,REJECT
+DOMAIN,adx.ys7.com
 
 # ==========================================
 # 个推（推送与广告）
@@ -117,8 +117,8 @@ DOMAIN,v66-ad.ndcjl.com
 DOMAIN,sdk.beizi.biz
 DOMAIN,ssp.1rtb.com
 DOMAIN,ad-api.adn-plus.com.cn
-DOMAIN,api.mobrtb.com,REJECT
-DOMAIN,bj-td-menta-01-callback.advlion.com,REJECT
+DOMAIN,api.mobrtb.com
+DOMAIN,bj-td-menta-01-callback.advlion.com
 DOMAIN-SUFFIX,ztoken.uyunad.com
 DOMAIN-SUFFIX,1rtb.net
 DOMAIN-SUFFIX,ubixioe.com
